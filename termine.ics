@@ -1,0 +1,1317 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SV Bohlingen//Tischtennis//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Bohlingen Tischtennis
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:615004ad1e45e419@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20240823
+DTEND;VALUE=DATE:20240827
+SUMMARY:Helfer bei der Sichelhenke
+LOCATION:Festplatz Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:171b050b837d953b@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240909
+SUMMARY:Saisonvorbereitung mit der SG Öpfingen
+LOCATION:Aachtal-Halle Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:8c5f93335fe34cdb@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+SUMMARY:Bezirksmeisterschaften Jugend (U13/U15)
+LOCATION:Singen
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c4aca936484a74@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20241213
+DTEND;VALUE=DATE:20241214
+SUMMARY:Weihnachtsfeier
+LOCATION:Clubheim am Sportplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:2ef727c78f25af1c@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:Kleine Vereinsmeisterschaft im Training
+LOCATION:Aachtal-Halle Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:8a83aae544e06d4c@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:Bezirkspokal-Finale – Bohlingen wird Pokalsieger
+LOCATION:Allensbach
+END:VEVENT
+BEGIN:VEVENT
+UID:3419b7ae114da82e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:Regionspokal (Herren 1)
+LOCATION:Haslach im Kinzigtal
+END:VEVENT
+BEGIN:VEVENT
+UID:9f8583b0a75413eb@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20250706
+DTEND;VALUE=DATE:20250707
+SUMMARY:Streckenposten beim Hegau Gravel Race
+END:VEVENT
+BEGIN:VEVENT
+UID:e2c32d2016cdf2ed@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20250711
+DTEND;VALUE=DATE:20250714
+SUMMARY:Hüttenwochenende
+LOCATION:Unterwasser (Schweiz)
+END:VEVENT
+BEGIN:VEVENT
+UID:5a3f89b5acdd4a72@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250826
+SUMMARY:Helfer bei der Sichelhenke
+LOCATION:Festplatz Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:854ead4abd3abb40@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250915
+SUMMARY:Saisonvorbereitung mit der SG Öpfingen
+LOCATION:Aachtal-Halle Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:3ec0c2bce0d6c038@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20251129T100000
+DTEND;TZID=Europe/Berlin:20251129T120000
+SUMMARY:Tischtennis-Fest „Tischtennis für alle“
+LOCATION:Aachtal-Halle Bohlingen
+DESCRIPTION:Heimspieltag aller Mannschaften\, Mitmachen und Party
+END:VEVENT
+BEGIN:VEVENT
+UID:febd7c5664d5e0d5@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:Weihnachtsfeier Tischtennis
+LOCATION:Clubheim am Sportplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7335bd4aeafa5e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20251227T090000
+DTEND;TZID=Europe/Berlin:20251227T150000
+SUMMARY:Turnier: 56. Pokalturnier TTC Mühlhausen
+LOCATION:Eugen-Schädler-Halle\, Obere Tiefe \, 78259 Mühlhausen-Ehingen
+DESCRIPTION:21 km ab Aachtal-Halle\nMeldeschluss: 22.12.2025\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/726020
+URL:https://www.mytischtennis.de/turnierwelt/turniere/726020
+END:VEVENT
+BEGIN:VEVENT
+UID:56625a706597d6ea@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20251228T090000
+DTEND;TZID=Europe/Berlin:20251228T150000
+SUMMARY:Turnier: 1. Deilinger Weihnachtsturnier
+LOCATION:Gemeindehalle\, Friedhofstr. 1\, 78586 Deilingen
+DESCRIPTION:82 km ab Aachtal-Halle\nMeldeschluss: 26.12.2025\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/713160
+URL:https://www.mytischtennis.de/turnierwelt/turniere/713160
+END:VEVENT
+BEGIN:VEVENT
+UID:64832499d8a3a43b@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260103T110000
+DTEND;TZID=Europe/Berlin:20260103T170000
+SUMMARY:Turnier: 44. esb-Turnier Blumberg
+LOCATION:Eichbergsporthalle\, Goethestraße 1\, 78176 Blumberg
+DESCRIPTION:38 km ab Aachtal-Halle\nMeldeschluss: 31.12.2025\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/700301
+URL:https://www.mytischtennis.de/turnierwelt/turniere/700301
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed6d39a9d764a9a@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:Trainingstag für die Rückrunde
+LOCATION:Mehrzweckhalle Öpfingen
+END:VEVENT
+BEGIN:VEVENT
+UID:40cd189ddeb7be59@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Vereinsmeisterschaft
+LOCATION:Aachtal-Halle Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:e890da0bd0649a7b@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260509T160000
+DTEND;TZID=Europe/Berlin:20260509T220000
+SUMMARY:Turnier: TTBW Race 2026
+LOCATION:Witthohalle\, Erich-Stärk-Straße 4\, 78576 Emmingen
+DESCRIPTION:34 km ab Aachtal-Halle\nMeldeschluss: 07.05.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/738387
+URL:https://www.mytischtennis.de/turnierwelt/turniere/738387
+END:VEVENT
+BEGIN:VEVENT
+UID:49a6154943262ec3@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260530T093000
+DTEND;TZID=Europe/Berlin:20260530T153000
+SUMMARY:Turnier: Internationale-Bodensee-Victas-Wosik-Trophy
+LOCATION:Sporthalle Eriskirch\, Greuther Strasse 1/1\, 88097 Eriskirch-Schl
+ att
+DESCRIPTION:78 km ab Aachtal-Halle\nMeldeschluss: 27.05.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/774820
+URL:https://www.mytischtennis.de/turnierwelt/turniere/774820
+END:VEVENT
+BEGIN:VEVENT
+UID:1651221bf9776665@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260615
+SUMMARY:Hüttenwochenende
+LOCATION:Unterwasser (Schweiz)
+END:VEVENT
+BEGIN:VEVENT
+UID:94489d871944a6c9@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:Generalversammlung SV Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:381c81a99f9a7dd4@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:Streckenposten beim Hegau Gravel Race
+END:VEVENT
+BEGIN:VEVENT
+UID:b6b9363f8a83df46@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:Sommerfest der Abteilung
+LOCATION:Clubheim am Sportplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:dbba4f4f0f3763c6@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260725T150000
+DTEND;TZID=Europe/Berlin:20260725T210000
+SUMMARY:Turnier: Iris Cup Eriskirch
+LOCATION:Sporthalle Eriskirch\, Greuther Strasse 1/1\, 88097 Eriskirch (Sch
+ latt)
+DESCRIPTION:78 km ab Aachtal-Halle\nMeldeschluss: 24.07.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/791840
+URL:https://www.mytischtennis.de/turnierwelt/turniere/791840
+END:VEVENT
+BEGIN:VEVENT
+UID:854e9cd109d21abe@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260901
+SUMMARY:Helfer bei der Sichelhenke
+LOCATION:Festplatz Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:c10bf119ec57904f@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260907
+SUMMARY:Trainingswochenende zur Saisonvorbereitung
+LOCATION:Aachtal-Halle Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:9a38642e37bdd97f@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260905T100000
+DTEND;TZID=Europe/Berlin:20260905T160000
+SUMMARY:Turnier: 5. Internationale Bodensee-Open 2026
+LOCATION:Sporthalle TSV Eriskirch\, Greuther Strasse 1/1\, 88097  Eriskirch
+ -Schlatt
+DESCRIPTION:78 km ab Aachtal-Halle\nMeldeschluss: 03.09.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/815620
+URL:https://www.mytischtennis.de/turnierwelt/turniere/815620
+END:VEVENT
+BEGIN:VEVENT
+UID:c7dbc747446113aa@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260912T090000
+DTEND;TZID=Europe/Berlin:20260912T150000
+SUMMARY:Turnier: 20. Internationales Tischtennisturnier LA Open 2026
+LOCATION:Sporthalle im Sportzentrum\, Sportanlagen 3/2\, 88085 Langenargen
+DESCRIPTION:81 km ab Aachtal-Halle\nMeldeschluss: 10.09.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/753340
+URL:https://www.mytischtennis.de/turnierwelt/turniere/753340
+END:VEVENT
+BEGIN:VEVENT
+UID:aad5b67699e16ecf@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260917T200000
+DTEND;TZID=Europe/Berlin:20260917T230000
+SUMMARY:SC Konstanz-Wollmatingen 2 – SV Bohlingen 2 (Herren 2) 2:4
+LOCATION:Turnhalle Berchenschule\, Breslauer Straße 16\, 78467 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_C_P/g
+ ruppe/534218/spielbericht/16327465/SC_Konstanz-Wollmatingen_II-vs-SV_Bohli
+ ngen_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_C_P/gruppe/53
+ 4218/spielbericht/16327465/SC_Konstanz-Wollmatingen_II-vs-SV_Bohlingen_II
+END:VEVENT
+BEGIN:VEVENT
+UID:f122b69726db5924@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260919T160000
+DTEND;TZID=Europe/Berlin:20260919T190000
+SUMMARY:SV Bohlingen 4 – TTC GW Konstanz 8 (Herren 4) 5:5
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984827/SV_Bohlingen_IV-vs-TTC_GW_Kon
+ stanz_VIII
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984827/SV_Bohlingen_IV-vs-TTC_GW_Konstanz_VI
+ II
+END:VEVENT
+BEGIN:VEVENT
+UID:ee6b87717b119d2e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260919T173000
+DTEND;TZID=Europe/Berlin:20260919T203000
+SUMMARY:SV Allensbach – SV Bohlingen 2 (Herren 2) 0:10
+LOCATION:Bodanrückhalle\, Schulstrasse 2\, 78476 Allensbach
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957052/SV_Allensbach-vs-SV_Bohlingen_
+ II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957052/SV_Allensbach-vs-SV_Bohlingen_II
+END:VEVENT
+BEGIN:VEVENT
+UID:c93549cc2dea1e7e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260919T190000
+DTEND;TZID=Europe/Berlin:20260919T220000
+SUMMARY:SV Bohlingen – TTC GW Konstanz 3 (Herren 1) 3:9
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956886/SV_Bohlingen-vs-TTC_GW_Konstanz_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956886/SV_Bohlingen-vs-TTC_GW_Konstanz_III
+END:VEVENT
+BEGIN:VEVENT
+UID:41f2b17a2090f452@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260924T203000
+DTEND;TZID=Europe/Berlin:20260924T233000
+SUMMARY:TV Überlingen 4 – SV Bohlingen 3 (Herren 3) 4:1
+LOCATION:Turnhalle Wiestorschule\, Wiestorstraße 31\, 88662 Überlingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/g
+ ruppe/534219/spielbericht/16327365/TV_%C3%9Cberlingen_IV-vs-SV_Bohlingen_I
+ II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/gruppe/53
+ 4219/spielbericht/16327365/TV_%C3%9Cberlingen_IV-vs-SV_Bohlingen_III
+END:VEVENT
+BEGIN:VEVENT
+UID:362fd1fac83ff4a1@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260926T160000
+DTEND;TZID=Europe/Berlin:20260926T190000
+SUMMARY:TV Überlingen 3 – SV Bohlingen 3 (Herren 3) 8:2
+LOCATION:Turnhalle Wiestorschule\, Wiestorstraße 31\, 88662 Überlingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025852/TV_%C3%9Cberlingen_III-vs-SV_
+ Bohlingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025852/TV_%C3%9Cberlingen_III-vs-SV_Bohlinge
+ n_III
+END:VEVENT
+BEGIN:VEVENT
+UID:0f6714039dc0438f@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20260926T170000
+DTEND;TZID=Europe/Berlin:20260926T200000
+SUMMARY:TTC Klettgau – SV Bohlingen (Herren 1) 9:4
+LOCATION:Sporthalle Erzingen\, In der Bütze 15\, 79771 Klettgau-Erzingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956906/TTC_Klettgau-vs-SV_Bohlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956906/TTC_Klettgau-vs-SV_Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:4aa67d48322f98e9@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261003T180000
+DTEND;TZID=Europe/Berlin:20261003T210000
+SUMMARY:TTC Beuren a.d. Aach 4 – SV Bohlingen 3 (Herren 3) 8:2
+LOCATION:Mehrzweckhalle im neuen Gemeindezentrum CURANA\, Eichbühlstrasse 
+ 22a\, 78224 Singen-Beuren
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025827/TTC_Beuren_a.d._Aach_IV-vs-SV
+ _Bohlingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025827/TTC_Beuren_a.d._Aach_IV-vs-SV_Bohling
+ en_III
+END:VEVENT
+BEGIN:VEVENT
+UID:d46d1f4353b01f05@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261008T193000
+DTEND;TZID=Europe/Berlin:20261008T223000
+SUMMARY:SV Bohlingen – TTC Vöhringen (Herren 1) 4:0
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_B_P/g
+ ruppe/534217/spielbericht/16251468/SV_Bohlingen-vs-TTC_V%C3%B6hringen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_B_P/gruppe/53
+ 4217/spielbericht/16251468/SV_Bohlingen-vs-TTC_V%C3%B6hringen
+END:VEVENT
+BEGIN:VEVENT
+UID:638462898ac69a8a@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261010T173000
+DTEND;TZID=Europe/Berlin:20261010T203000
+SUMMARY:TTC Stockach-Zizenhausen – SV Bohlingen 2 (Herren 2) 2:8
+LOCATION:Jahnhalle Stockach\, Jahnweg 1\, 78333 Stockach
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957037/TTC_Stockach-Zizenhausen-vs-SV
+ _Bohlingen_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957037/TTC_Stockach-Zizenhausen-vs-SV_Bohling
+ en_II
+END:VEVENT
+BEGIN:VEVENT
+UID:f0fb7c0f0d18481d@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261013T204500
+DTEND;TZID=Europe/Berlin:20261013T234500
+SUMMARY:TTC GW Konstanz 7 – SV Bohlingen 4 (Herren 4) 0:4
+LOCATION:Heinrich-Suso-Gymnasium\, Neuhauser Str. 1\, 78464 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/g
+ ruppe/534219/spielbericht/16367369/TTC_GW_Konstanz_VII-vs-SV_Bohlingen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/gruppe/53
+ 4219/spielbericht/16367369/TTC_GW_Konstanz_VII-vs-SV_Bohlingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea1d284f20f51ac@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261016T193000
+DTEND;TZID=Europe/Berlin:20261016T223000
+SUMMARY:TTV Radolfzell 2 – SV Bohlingen 4 (Herren 4) 3:7
+LOCATION:Sonnenrainturnhalle\, Schlesierstrasse 31\, 78315 Radolfzell
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984819/TTV_Radolfzell_II-vs-SV_Bohli
+ ngen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984819/TTV_Radolfzell_II-vs-SV_Bohlingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:f571869f198e2300@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261017T150000
+DTEND;TZID=Europe/Berlin:20261017T180000
+SUMMARY:TTS Gottmadingen – SV Bohlingen (Herren 1) 9:6
+LOCATION:Hebelhalle Gottmadingen\, Rathausplatz 4\, 78244 Gottmadingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956905/TTS_Gottmadingen-vs-SV_Bohlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956905/TTS_Gottmadingen-vs-SV_Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:bcb21207ca96beba@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261017T160000
+DTEND;TZID=Europe/Berlin:20261017T190000
+SUMMARY:SV Bohlingen 2 – TTV Radolfzell (Herren 2) 5:5
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957047/SV_Bohlingen_II-vs-TTV_Radolfz
+ ell
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957047/SV_Bohlingen_II-vs-TTV_Radolfzell
+END:VEVENT
+BEGIN:VEVENT
+UID:6ee72fff2d6cdb31@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261017T190000
+DTEND;TZID=Europe/Berlin:20261017T220000
+SUMMARY:SV Bohlingen 3 – TTS Gottmadingen 4 (Herren 3) 6:4
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025828/SV_Bohlingen_III-vs-TTS_Gottm
+ adingen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025828/SV_Bohlingen_III-vs-TTS_Gottmadingen_
+ IV
+END:VEVENT
+BEGIN:VEVENT
+UID:c50a2f9fc26a851a@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261022T193000
+DTEND;TZID=Europe/Berlin:20261022T223000
+SUMMARY:SV Bohlingen 3 – TV Überlingen 2 (Herren 3) 4:1
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/g
+ ruppe/534219/spielbericht/16367365/SV_Bohlingen_III-vs-TV_%C3%9Cberlingen_
+ II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/gruppe/53
+ 4219/spielbericht/16367365/SV_Bohlingen_III-vs-TV_%C3%9Cberlingen_II
+END:VEVENT
+BEGIN:VEVENT
+UID:71caed8577c27d5e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261024T160000
+DTEND;TZID=Europe/Berlin:20261024T190000
+SUMMARY:SV Bohlingen 2 – SC Konstanz-Wollmatingen (Herren 2) 1:9
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957041/SV_Bohlingen_II-vs-SC_Konstanz
+ -Wollmatingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957041/SV_Bohlingen_II-vs-SC_Konstanz-Wollmat
+ ingen
+END:VEVENT
+BEGIN:VEVENT
+UID:391e60ded2deb2ac@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261024T160000
+DTEND;TZID=Europe/Berlin:20261024T190000
+SUMMARY:SV Bohlingen 4 – SC Konstanz-Wollmatingen 6 (Herren 4) 6:4
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984812/SV_Bohlingen_IV-vs-SC_Konstan
+ z-Wollmatingen_VI
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984812/SV_Bohlingen_IV-vs-SC_Konstanz-Wollma
+ tingen_VI
+END:VEVENT
+BEGIN:VEVENT
+UID:704ac5798bc4b566@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261024T190000
+DTEND;TZID=Europe/Berlin:20261024T220000
+SUMMARY:SV Bohlingen – TTF Stühlingen (Herren 1) 9:3
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956910/SV_Bohlingen-vs-TTF_St%C3%BChlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956910/SV_Bohlingen-vs-TTF_St%C3%BChlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:afe145bf3f6c1dff@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261031T173000
+DTEND;TZID=Europe/Berlin:20261031T203000
+SUMMARY:TTC Stockach-Zizenhausen 3 – SV Bohlingen 3 (Herren 3) 3:7
+LOCATION:Jahnhalle Stockach\, Jahnweg 1\, 78333 Stockach
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025825/TTC_Stockach-Zizenhausen_III-
+ vs-SV_Bohlingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025825/TTC_Stockach-Zizenhausen_III-vs-SV_Bo
+ hlingen_III
+END:VEVENT
+BEGIN:VEVENT
+UID:0f3b35383a19763e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261107T090000
+DTEND;TZID=Europe/Berlin:20261107T150000
+SUMMARY:Turnier: Bezirksmeisterschaften Erwachsene und Senioren - Bezirk SN
+ B
+LOCATION:Eugen- Schädler Halle\, Obere Tiefe 1\, 78259 Mühlhausen-Ehingen
+DESCRIPTION:21 km ab Aachtal-Halle\nMeldeschluss: 05.11.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/852180
+URL:https://www.mytischtennis.de/turnierwelt/turniere/852180
+END:VEVENT
+BEGIN:VEVENT
+UID:bd9fdab49cfa2b29@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261114T150000
+DTEND;TZID=Europe/Berlin:20261114T180000
+SUMMARY:SC Konstanz-Wollmatingen 4 – SV Bohlingen 4 (Herren 4) 2:8
+LOCATION:Turnhalle Berchenschule\, Breslauer Straße 16\, 78467 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984831/SC_Konstanz-Wollmatingen_IV-v
+ s-SV_Bohlingen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984831/SC_Konstanz-Wollmatingen_IV-vs-SV_Boh
+ lingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:5547aa53a69af648@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261114T160000
+DTEND;TZID=Europe/Berlin:20261114T190000
+SUMMARY:RV Bittelbrunn – SV Bohlingen (Herren 1) 4:9
+LOCATION:Petersfelshalle Bittelbrunn\, Friedhofstrasse 2\, 78234 Engen-Bitt
+ elbrunn
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956896/RV_Bittelbrunn-vs-SV_Bohlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956896/RV_Bittelbrunn-vs-SV_Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:5837c1e8a4f5d68c@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261114T183000
+DTEND;TZID=Europe/Berlin:20261114T213000
+SUMMARY:TTC Singen 3 – SV Bohlingen 3 (Herren 3) 6:4
+LOCATION:Kreissporthalle Singen\, Herderstr. 15\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025848/TTC_Singen_III-vs-SV_Bohlinge
+ n_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025848/TTC_Singen_III-vs-SV_Bohlingen_III
+END:VEVENT
+BEGIN:VEVENT
+UID:9088c84f590d440d@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261114T190000
+DTEND;TZID=Europe/Berlin:20261114T220000
+SUMMARY:TV Überlingen – SV Bohlingen 2 (Herren 2) 0:10
+LOCATION:Turnhalle Wiestorschule\, Wiestorstraße 31\, 88662 Überlingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957045/TV_%C3%9Cberlingen-vs-SV_Bohli
+ ngen_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957045/TV_%C3%9Cberlingen-vs-SV_Bohlingen_II
+END:VEVENT
+BEGIN:VEVENT
+UID:c34feb3b0a739f4d@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261117T200000
+DTEND;TZID=Europe/Berlin:20261117T230000
+SUMMARY:TTG Marbach-Rietheim 2 – SV Bohlingen 3 (Herren 3) 4:2
+LOCATION:Turnhalle Marbach\, Forellenweg 6\, 78052 VS-Marbach
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/g
+ ruppe/534219/spielbericht/16376531/TTG_Marbach-Rietheim_II-vs-SV_Bohlingen
+ _III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/gruppe/53
+ 4219/spielbericht/16376531/TTG_Marbach-Rietheim_II-vs-SV_Bohlingen_III
+END:VEVENT
+BEGIN:VEVENT
+UID:2735b290f434189e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261121T150000
+DTEND;TZID=Europe/Berlin:20261121T180000
+SUMMARY:TTS Gottmadingen 3 – SV Bohlingen 3 (Herren 3) 2:8
+LOCATION:Hebelhalle Gottmadingen\, Rathausplatz 4\, 78244 Gottmadingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025839/TTS_Gottmadingen_III-vs-SV_Bo
+ hlingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025839/TTS_Gottmadingen_III-vs-SV_Bohlingen_
+ III
+END:VEVENT
+BEGIN:VEVENT
+UID:23eaedc828efcb1c@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261121T193000
+DTEND;TZID=Europe/Berlin:20261121T223000
+SUMMARY:TTC Riedöschingen – SV Bohlingen (Herren 1) 5:9
+LOCATION:Kompromißbachhalle\, Im Schubis 7\, 78176 Blumberg
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956911/TTC_Ried%C3%B6schingen-vs-SV_Bohlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956911/TTC_Ried%C3%B6schingen-vs-SV_Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:e3ceee2320805841@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261128T170000
+DTEND;TZID=Europe/Berlin:20261128T200000
+SUMMARY:SV Bohlingen – SPVGG. F.A.L. Frickingen (Herren 1) 6:9
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956895/SV_Bohlingen-vs-SPVGG._F.A.L._Frickingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956895/SV_Bohlingen-vs-SPVGG._F.A.L._Frickingen
+END:VEVENT
+BEGIN:VEVENT
+UID:6021ea86abf492c4@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261128T190000
+DTEND;TZID=Europe/Berlin:20261128T220000
+SUMMARY:SV Bohlingen 2 – TTC GW Konstanz 5 (Herren 2) 4:6
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957038/SV_Bohlingen_II-vs-TTC_GW_Kons
+ tanz_V
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957038/SV_Bohlingen_II-vs-TTC_GW_Konstanz_V
+END:VEVENT
+BEGIN:VEVENT
+UID:efa75e7a15405ba6@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261129T090000
+DTEND;TZID=Europe/Berlin:20261129T150000
+SUMMARY:Turnier: Arnegger-Cup
+LOCATION:Sporthalle Langenargen\, Sportanlagen 3/2\, 88085 Langenargen
+DESCRIPTION:81 km ab Aachtal-Halle\nMeldeschluss: 27.11.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/856620
+URL:https://www.mytischtennis.de/turnierwelt/turniere/856620
+END:VEVENT
+BEGIN:VEVENT
+UID:8eca629e9ea12b73@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261129T143000
+DTEND;TZID=Europe/Berlin:20261129T173000
+SUMMARY:SV Bohlingen 4 – SV Allensbach 3 (Herren 4) 1:9
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984818/SV_Bohlingen_IV-vs-SV_Allensb
+ ach_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984818/SV_Bohlingen_IV-vs-SV_Allensbach_III
+END:VEVENT
+BEGIN:VEVENT
+UID:f0cfb4057f9e0a1d@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261201T190000
+DTEND;TZID=Europe/Berlin:20261201T220000
+SUMMARY:TTC Sulgen 3 – SV Bohlingen 3 (Herren 3) 4:1
+LOCATION:Turn-und Festhalle\, Sulgauerstraße 5\, 78713 Schramberg-Sulgen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/g
+ ruppe/534219/spielbericht/16388707/TTC_Sulgen_III-vs-SV_Bohlingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_D_P/gruppe/53
+ 4219/spielbericht/16388707/TTC_Sulgen_III-vs-SV_Bohlingen_III
+END:VEVENT
+BEGIN:VEVENT
+UID:89bc9c174e5bfa47@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261205T100000
+DTEND;TZID=Europe/Berlin:20261205T160000
+SUMMARY:Turnier: 2. Deilinger Weihnachsturnier
+LOCATION:Gemeindehalle\, Friedhofstraße 1\, 78586 Deilingen
+DESCRIPTION:82 km ab Aachtal-Halle\nMeldeschluss: 03.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/840980
+URL:https://www.mytischtennis.de/turnierwelt/turniere/840980
+END:VEVENT
+BEGIN:VEVENT
+UID:60c0e14a3119bf62@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261205T160000
+DTEND;TZID=Europe/Berlin:20261205T190000
+SUMMARY:TV Überlingen 2 – SV Bohlingen 3 (Herren 3) 3:7
+LOCATION:Turnhalle Wiestorschule\, Wiestorstraße 31\, 88662 Überlingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025842/TV_%C3%9Cberlingen_II-vs-SV_B
+ ohlingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025842/TV_%C3%9Cberlingen_II-vs-SV_Bohlingen
+ _III
+END:VEVENT
+BEGIN:VEVENT
+UID:094186b88528774b@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261210T193000
+DTEND;TZID=Europe/Berlin:20261210T223000
+SUMMARY:SV Bohlingen – TV St.Georgen (Herren 1) 2:4
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_B_P/g
+ ruppe/534217/spielbericht/16389907/SV_Bohlingen-vs-TV_St.Georgen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_B_P/gruppe/53
+ 4217/spielbericht/16389907/SV_Bohlingen-vs-TV_St.Georgen
+END:VEVENT
+BEGIN:VEVENT
+UID:80956bc041deb2f8@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261211T190000
+DTEND;TZID=Europe/Berlin:20261211T220000
+SUMMARY:TUS Immenstaad 2 – SV Bohlingen 4 (Herren 4) 6:4
+LOCATION:Sporthalle\, Linzgauweg \, 88090 Immenstaad
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984817/TUS_Immenstaad_II-vs-SV_Bohli
+ ngen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984817/TUS_Immenstaad_II-vs-SV_Bohlingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:b95dacf9f7ef34ed@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261212T183000
+DTEND;TZID=Europe/Berlin:20261212T213000
+SUMMARY:TTC GW Konstanz 4 – SV Bohlingen 2 (Herren 2) 3:7
+LOCATION:Heinrich-Suso-Gymnasium\, Neuhauser Str. 1\, 78464 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957040/TTC_GW_Konstanz_IV-vs-SV_Bohli
+ ngen_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957040/TTC_GW_Konstanz_IV-vs-SV_Bohlingen_II
+END:VEVENT
+BEGIN:VEVENT
+UID:a0be896bf62a07b0@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261213T100000
+DTEND;TZID=Europe/Berlin:20261213T130000
+SUMMARY:TTC Singen 5 – SV Bohlingen 4 (Herren 4) 6:4
+LOCATION:Bruderhofhalle\, Feldbergstr. 36\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984825/TTC_Singen_V-vs-SV_Bohlingen_
+ IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984825/TTC_Singen_V-vs-SV_Bohlingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:f24db94086a37819@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261218T183000
+DTEND;TZID=Europe/Berlin:20261218T203000
+SUMMARY:Weihnachtsfeier Tischtennis
+LOCATION:Clubheim am Sportplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:349f75c918a0c787@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261219T110000
+DTEND;TZID=Europe/Berlin:20261219T170000
+SUMMARY:Turnier: Iris-Ice-Cup Eriskirch
+LOCATION:Sporthalle TSV Eriskirch\, Greuther Strasse 1/1\, 88097  Eriskirch
+ -Schlatt
+DESCRIPTION:78 km ab Aachtal-Halle\nMeldeschluss: 18.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/845180
+URL:https://www.mytischtennis.de/turnierwelt/turniere/845180
+END:VEVENT
+BEGIN:VEVENT
+UID:f4d8849783fb8c9c@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261219T160000
+DTEND;TZID=Europe/Berlin:20261219T220000
+SUMMARY:Turnier: Advents-Turnier SV Liptingen
+LOCATION:Schloßbühlhalle\, Jägerstrasse13\, 78567 Liptingen
+DESCRIPTION:29 km ab Aachtal-Halle\nMeldeschluss: 17.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/861760
+URL:https://www.mytischtennis.de/turnierwelt/turniere/861760
+END:VEVENT
+BEGIN:VEVENT
+UID:d99d0db6e6f89dfc@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261219T190000
+DTEND;TZID=Europe/Berlin:20261220T010000
+SUMMARY:Turnier: Advents-Turnier SV Liptingen
+LOCATION:Schloßbühlhalle\, Jägerstrasse13\, 78567 Liptingen
+DESCRIPTION:29 km ab Aachtal-Halle\nMeldeschluss: 17.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/861780
+URL:https://www.mytischtennis.de/turnierwelt/turniere/861780
+END:VEVENT
+BEGIN:VEVENT
+UID:cf7d23d1e4b37951@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261220T130000
+DTEND;TZID=Europe/Berlin:20261220T190000
+SUMMARY:Turnier: Cup der Verrückten
+LOCATION:Sporthalle Langenargen\, Sportanlagen 3/2\, 88085 Langenargen
+DESCRIPTION:81 km ab Aachtal-Halle\nMeldeschluss: 18.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/856640
+URL:https://www.mytischtennis.de/turnierwelt/turniere/856640
+END:VEVENT
+BEGIN:VEVENT
+UID:467000c1c676b7de@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20261220T160000
+DTEND;TZID=Europe/Berlin:20261220T220000
+SUMMARY:Turnier: Advents-Turnier SV Liptingen
+LOCATION:Schloßbühlhalle\, Jägerstrasse13\, 78567 Liptingen
+DESCRIPTION:29 km ab Aachtal-Halle\nMeldeschluss: 17.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/861800
+URL:https://www.mytischtennis.de/turnierwelt/turniere/861800
+END:VEVENT
+BEGIN:VEVENT
+UID:f2f3d7e55b4399a6@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Vereinsmeisterschaft
+LOCATION:Aachtal-Halle Bohlingen
+DESCRIPTION:Vorbereitung auf die Rückrunde\, Beginn voraussichtlich 10:00 
+ Uhr
+END:VEVENT
+BEGIN:VEVENT
+UID:afe530c55bcad78e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270102T090000
+DTEND;TZID=Europe/Berlin:20270102T150000
+SUMMARY:Turnier: 57. Pokalturnier TTC Mühlhausen
+LOCATION:Eugen-Schädler-Halle\, Obere Tiefe 1\, 78259 Mühlhausen-Ehingen
+DESCRIPTION:21 km ab Aachtal-Halle\nMeldeschluss: 23.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/867740
+URL:https://www.mytischtennis.de/turnierwelt/turniere/867740
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a35aa330ccb8d5@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270102T090000
+DTEND;TZID=Europe/Berlin:20270102T150000
+SUMMARY:Turnier: 31. 3-Königs-Turnier SV Ettenkirch
+LOCATION:Ludwig-Roos-Halle\, Gregor-Schwake-Str. 9\, 88048 Friedrichshafen
+DESCRIPTION:75 km ab Aachtal-Halle\nMeldeschluss: 31.12.2026\nhttps://www.t
+ tbw.de/fileadmin/ttvbw/Bezirke/Oberschwaben/Nachrichten/2026-2027/20270102
+ _3Koenigsturnier_Ausschreibung.pdf
+URL:https://www.ttbw.de/fileadmin/ttvbw/Bezirke/Oberschwaben/Nachrichten/20
+ 26-2027/20270102_3Koenigsturnier_Ausschreibung.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:39e7ba6bde7254ae@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270102T110000
+DTEND;TZID=Europe/Berlin:20270102T170000
+SUMMARY:Turnier: SW_45.esb-Turnier Blumberg
+LOCATION:Eichbergsporthalle\, Goehtestraße 1\, 78176 Blumberg
+DESCRIPTION:36 km ab Aachtal-Halle\nMeldeschluss: 27.12.2026\nhttps://www.m
+ ytischtennis.de/turnierwelt/turniere/849980
+URL:https://www.mytischtennis.de/turnierwelt/turniere/849980
+END:VEVENT
+BEGIN:VEVENT
+UID:15067e40468da2a5@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270116T190000
+DTEND;TZID=Europe/Berlin:20270116T220000
+SUMMARY:SV Bohlingen 3 – TTC Singen 3 (Herren 3)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025874/SV_Bohlingen_III-vs-TTC_Singe
+ n_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025874/SV_Bohlingen_III-vs-TTC_Singen_III
+END:VEVENT
+BEGIN:VEVENT
+UID:f798e5d3b48a7e33@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+DTEND;TZID=Europe/Berlin:20270122T230000
+SUMMARY:TTC GW Konstanz 8 – SV Bohlingen 4 (Herren 4)
+LOCATION:Heinrich-Suso-Gymnasium\, Neuhauser Str. 1\, 78464 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984854/TTC_GW_Konstanz_VIII-vs-SV_Bo
+ hlingen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984854/TTC_GW_Konstanz_VIII-vs-SV_Bohlingen_
+ IV
+END:VEVENT
+BEGIN:VEVENT
+UID:1ec6ae1cb34319f9@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270123T143000
+DTEND;TZID=Europe/Berlin:20270123T173000
+SUMMARY:TTC GW Konstanz 3 – SV Bohlingen (Herren 1)
+LOCATION:Heinrich-Suso-Gymnasium\, Neuhauser Str. 1\, 78464 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956922/TTC_GW_Konstanz_III-vs-SV_Bohlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956922/TTC_GW_Konstanz_III-vs-SV_Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:3efcf9b9aed6d650@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270123T160000
+DTEND;TZID=Europe/Berlin:20270123T190000
+SUMMARY:SV Bohlingen 2 – TTC Stockach-Zizenhausen (Herren 2)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957069/SV_Bohlingen_II-vs-TTC_Stockac
+ h-Zizenhausen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957069/SV_Bohlingen_II-vs-TTC_Stockach-Zizenh
+ ausen
+END:VEVENT
+BEGIN:VEVENT
+UID:1430cec50514bdd9@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270123T190000
+DTEND;TZID=Europe/Berlin:20270123T220000
+SUMMARY:SV Bohlingen 3 – TTC Beuren a.d. Aach 4 (Herren 3)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025879/SV_Bohlingen_III-vs-TTC_Beure
+ n_a.d._Aach_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025879/SV_Bohlingen_III-vs-TTC_Beuren_a.d._A
+ ach_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:47a8d1a99c4eea52@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270124T090000
+DTEND;TZID=Europe/Berlin:20270124T110000
+SUMMARY:Final Four Bezirkspokal mit Herren 3
+LOCATION:Bräunlingen\, Schulstraße 6\, 78199 Bräunlingen
+DESCRIPTION:Halbfinale und Finale\, Halle ab 08:00 Uhr geöffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:0a9379ee33df1901@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270129T193000
+DTEND;TZID=Europe/Berlin:20270129T223000
+SUMMARY:TTV Radolfzell – SV Bohlingen 2 (Herren 2)
+LOCATION:Sonnenrainturnhalle\, Schlesierstrasse 31\, 78315 Radolfzell
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957078/TTV_Radolfzell-vs-SV_Bohlingen
+ _II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957078/TTV_Radolfzell-vs-SV_Bohlingen_II
+END:VEVENT
+BEGIN:VEVENT
+UID:2783996ce1862c83@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270213T160000
+DTEND;TZID=Europe/Berlin:20270213T190000
+SUMMARY:SV Bohlingen 2 – SV Allensbach (Herren 2)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957059/SV_Bohlingen_II-vs-SV_Allensba
+ ch
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957059/SV_Bohlingen_II-vs-SV_Allensbach
+END:VEVENT
+BEGIN:VEVENT
+UID:eed46225e7789d54@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270213T160000
+DTEND;TZID=Europe/Berlin:20270213T190000
+SUMMARY:SV Bohlingen 4 – TTV Radolfzell 2 (Herren 4)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984843/SV_Bohlingen_IV-vs-TTV_Radolf
+ zell_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984843/SV_Bohlingen_IV-vs-TTV_Radolfzell_II
+END:VEVENT
+BEGIN:VEVENT
+UID:92061061111103f0@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270213T190000
+DTEND;TZID=Europe/Berlin:20270213T220000
+SUMMARY:SV Bohlingen – TTS Gottmadingen (Herren 1)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956920/SV_Bohlingen-vs-TTS_Gottmadingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956920/SV_Bohlingen-vs-TTS_Gottmadingen
+END:VEVENT
+BEGIN:VEVENT
+UID:6cc4035baf9e2f2e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270220T160000
+DTEND;TZID=Europe/Berlin:20270220T190000
+SUMMARY:SV Bohlingen 4 – SC Konstanz-Wollmatingen 4 (Herren 4)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984856/SV_Bohlingen_IV-vs-SC_Konstan
+ z-Wollmatingen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984856/SV_Bohlingen_IV-vs-SC_Konstanz-Wollma
+ tingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:686073ca04fd059b@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270220T183000
+DTEND;TZID=Europe/Berlin:20270220T213000
+SUMMARY:SC Konstanz-Wollmatingen – SV Bohlingen 2 (Herren 2)
+LOCATION:Turnhalle Berchenschule\, Breslauer Straße 16\, 78467 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957086/SC_Konstanz-Wollmatingen-vs-SV
+ _Bohlingen_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957086/SC_Konstanz-Wollmatingen-vs-SV_Bohling
+ en_II
+END:VEVENT
+BEGIN:VEVENT
+UID:d1e375d0278722bd@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270220T190000
+DTEND;TZID=Europe/Berlin:20270220T220000
+SUMMARY:TTF Stühlingen – SV Bohlingen (Herren 1)
+LOCATION:Stadthalle\, Am Bahndamm 13\, 79780 Stühlingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956926/TTF_St%C3%BChlingen-vs-SV_Bohlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956926/TTF_St%C3%BChlingen-vs-SV_Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dec24bfa7b083384@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270227T173000
+DTEND;TZID=Europe/Berlin:20270227T203000
+SUMMARY:SV Allensbach 3 – SV Bohlingen 4 (Herren 4)
+LOCATION:Bodanrückhalle\, Schulstrasse 2\, 78476 Allensbach
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984848/SV_Allensbach_III-vs-SV_Bohli
+ ngen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984848/SV_Allensbach_III-vs-SV_Bohlingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:2b2efbcb5d0a0816@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270227T190000
+DTEND;TZID=Europe/Berlin:20270227T220000
+SUMMARY:SV Bohlingen – TTC Riedöschingen (Herren 1)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956914/SV_Bohlingen-vs-TTC_Ried%C3%B6schingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956914/SV_Bohlingen-vs-TTC_Ried%C3%B6schingen
+END:VEVENT
+BEGIN:VEVENT
+UID:ec3f8a996f180d55@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270227T190000
+DTEND;TZID=Europe/Berlin:20270227T220000
+SUMMARY:SV Bohlingen 3 – TTC Stockach-Zizenhausen 3 (Herren 3)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025901/SV_Bohlingen_III-vs-TTC_Stock
+ ach-Zizenhausen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025901/SV_Bohlingen_III-vs-TTC_Stockach-Zize
+ nhausen_III
+END:VEVENT
+BEGIN:VEVENT
+UID:db3aa316c107617e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270306T150000
+DTEND;TZID=Europe/Berlin:20270306T180000
+SUMMARY:SC Konstanz-Wollmatingen 6 – SV Bohlingen 4 (Herren 4)
+LOCATION:Turnhalle Berchenschule\, Breslauer Straße 16\, 78467 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984860/SC_Konstanz-Wollmatingen_VI-v
+ s-SV_Bohlingen_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984860/SC_Konstanz-Wollmatingen_VI-vs-SV_Boh
+ lingen_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:70da5af43b906492@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270306T160000
+DTEND;TZID=Europe/Berlin:20270306T190000
+SUMMARY:SV Bohlingen 2 – TV Überlingen (Herren 2)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957070/SV_Bohlingen_II-vs-TV_%C3%9Cbe
+ rlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957070/SV_Bohlingen_II-vs-TV_%C3%9Cberlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:3d71f5f31d205d2c@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270306T190000
+DTEND;TZID=Europe/Berlin:20270306T220000
+SUMMARY:SV Bohlingen – RV Bittelbrunn (Herren 1)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956932/SV_Bohlingen-vs-RV_Bittelbrunn
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956932/SV_Bohlingen-vs-RV_Bittelbrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:0d26a43198f375ac@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270306T190000
+DTEND;TZID=Europe/Berlin:20270306T220000
+SUMMARY:SV Bohlingen 3 – TTS Gottmadingen 3 (Herren 3)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025889/SV_Bohlingen_III-vs-TTS_Gottm
+ adingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025889/SV_Bohlingen_III-vs-TTS_Gottmadingen_
+ III
+END:VEVENT
+BEGIN:VEVENT
+UID:bffd48c175a4aa00@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270313T190000
+DTEND;TZID=Europe/Berlin:20270313T220000
+SUMMARY:SV Bohlingen 3 – TV Überlingen 3 (Herren 3)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025895/SV_Bohlingen_III-vs-TV_%C3%9C
+ berlingen_III
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025895/SV_Bohlingen_III-vs-TV_%C3%9Cberlinge
+ n_III
+END:VEVENT
+BEGIN:VEVENT
+UID:5512cdc97b643d8b@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270320T160000
+DTEND;TZID=Europe/Berlin:20270320T190000
+SUMMARY:SV Bohlingen 2 – TTC GW Konstanz 4 (Herren 2)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957082/SV_Bohlingen_II-vs-TTC_GW_Kons
+ tanz_IV
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957082/SV_Bohlingen_II-vs-TTC_GW_Konstanz_IV
+END:VEVENT
+BEGIN:VEVENT
+UID:9776bf068d06eb91@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270320T160000
+DTEND;TZID=Europe/Berlin:20270320T190000
+SUMMARY:SV Bohlingen 4 – TUS Immenstaad 2 (Herren 4)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984841/SV_Bohlingen_IV-vs-TUS_Immens
+ taad_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984841/SV_Bohlingen_IV-vs-TUS_Immenstaad_II
+END:VEVENT
+BEGIN:VEVENT
+UID:f789ac7e9daa13f2@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270320T190000
+DTEND;TZID=Europe/Berlin:20270320T220000
+SUMMARY:SV Bohlingen – TTC Klettgau (Herren 1)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956930/SV_Bohlingen-vs-TTC_Klettgau
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956930/SV_Bohlingen-vs-TTC_Klettgau
+END:VEVENT
+BEGIN:VEVENT
+UID:ea01533a4e9f173e@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270320T190000
+DTEND;TZID=Europe/Berlin:20270320T220000
+SUMMARY:SV Bohlingen 3 – TV Überlingen 2 (Herren 3)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%
+ 284er%29/gruppe/531228/spielbericht/16025900/SV_Bohlingen_III-vs-TV_%C3%9C
+ berlingen_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLB_%284er%29
+ /gruppe/531228/spielbericht/16025900/SV_Bohlingen_III-vs-TV_%C3%9Cberlinge
+ n_II
+END:VEVENT
+BEGIN:VEVENT
+UID:10c4aa0da0107513@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270403T180000
+DTEND;TZID=Europe/Berlin:20270403T210000
+SUMMARY:SPVGG. F.A.L. Frickingen – SV Bohlingen (Herren 1)
+LOCATION:Graf-Burchard-Halle\, Lippertsreuter Str. 12\, 88699 Frickingen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gr
+ uppe/531158/spielbericht/15956921/SPVGG._F.A.L._Frickingen-vs-SV_Bohlingen
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BL/gruppe/531
+ 158/spielbericht/15956921/SPVGG._F.A.L._Frickingen-vs-SV_Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:c378325450b3bbb1@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270410T143000
+DTEND;TZID=Europe/Berlin:20270410T173000
+SUMMARY:TTC GW Konstanz 5 – SV Bohlingen 2 (Herren 2)
+LOCATION:Heinrich-Suso-Gymnasium\, Neuhauser Str. 1\, 78464 Konstanz
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%2
+ 84er%29/gruppe/531162/spielbericht/15957064/TTC_GW_Konstanz_V-vs-SV_Bohlin
+ gen_II
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_BK_%284er%29/
+ gruppe/531162/spielbericht/15957064/TTC_GW_Konstanz_V-vs-SV_Bohlingen_II
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e821e57fd0e250@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270410T180000
+DTEND;TZID=Europe/Berlin:20270410T210000
+SUMMARY:SV Bohlingen 4 – TTC Singen 5 (Herren 4)
+LOCATION:Aachtal-Halle Bohlingen\, Zum Espen 14\, 78224 Singen
+DESCRIPTION:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%
+ 284er%29/gruppe/531238/spielbericht/15984838/SV_Bohlingen_IV-vs-TTC_Singen
+ _V
+URL:https://www.mytischtennis.de/click-tt/TTBW/26--27/ligen/E_KLC_%284er%29
+ /gruppe/531238/spielbericht/15984838/SV_Bohlingen_IV-vs-TTC_Singen_V
+END:VEVENT
+BEGIN:VEVENT
+UID:9dce4899c04780b6@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270424T193000
+DTEND;TZID=Europe/Berlin:20270424T213000
+SUMMARY:Generalversammlung SV Bohlingen
+LOCATION:Clubheim am Sportplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:309c28eca95afc19@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270515T150000
+DTEND;TZID=Europe/Berlin:20270515T170000
+SUMMARY:Frühlingsfest mit Einweihung Grillplatz
+LOCATION:Clubheim am Sportplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:de950626ba069af9@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Saisonabschluss (Juni\, Termin folgt)
+DESCRIPTION:Termin folgt
+END:VEVENT
+BEGIN:VEVENT
+UID:1533f738e53f7640@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:Hüttenwochenende (18.–20.06. oder 25.–27.06.2027\, Termin folg
+ t)
+LOCATION:Unterwasser (Schweiz)
+DESCRIPTION:Termin wird noch festgelegt
+END:VEVENT
+BEGIN:VEVENT
+UID:c58d6ba353e92675@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;TZID=Europe/Berlin:20270821T070000
+DTEND;TZID=Europe/Berlin:20270821T090000
+SUMMARY:Zeltaufbau Sichelhenke
+LOCATION:Festplatz Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:47a16c75c8a43198@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270831
+SUMMARY:Helfer bei der Sichelhenke
+LOCATION:Festplatz Bohlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:332aab8e69545966@svb-tischtennis
+DTSTAMP:20261223T140419Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Trainingswochenende zur Saisonvorbereitung (Anfang September\, Term
+ in folgt)
+DESCRIPTION:Termin folgt
+END:VEVENT
+END:VCALENDAR
